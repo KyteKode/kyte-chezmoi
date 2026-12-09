@@ -1,0 +1,131 @@
+{
+  "name": "default-monitor-profile",
+  "created_at": "2026-12-06T04:44:05.47809477Z",
+  "updated_at": "2026-12-06T04:56:18.0561708Z",
+  "outputs": [
+    {
+      "key": "acer technologies|xv272u v|3325073203lij",
+      "match_key": "acer technologies|xv272u v|3325073203lij",
+      "name": "DP-2",
+      "description": "Acer Technologies XV272U V 3325073203LIJ",
+      "make": "Acer Technologies",
+      "model": "XV272U V",
+      "serial": "3325073203LIJ",
+      "enabled": true,
+      "mode": "2560x1440@170.00Hz",
+      "width": 2560,
+      "height": 1440,
+      "refresh": 170,
+      "x": 5440,
+      "y": -840,
+      "scale": 1,
+      "vrr": 2,
+      "transform": 3,
+      "bitdepth": 8,
+      "cm": "srgb",
+      "sdr_brightness": 1,
+      "sdr_saturation": 1,
+      "sdr_min_luminance": 0.2,
+      "sdr_max_luminance": 80,
+      "min_luminance": 0
+    },
+    {
+      "key": "lg electronics|lg hdr 4k|101nthme9473",
+      "match_key": "lg electronics|lg hdr 4k|101nthme9473",
+      "name": "HDMI-A-1",
+      "description": "LG Electronics LG HDR 4K 101NTHME9473",
+      "make": "LG Electronics",
+      "model": "LG HDR 4K",
+      "serial": "101NTHME9473",
+      "enabled": true,
+      "mode": "3840x2160@60.00Hz",
+      "width": 3840,
+      "height": 2160,
+      "refresh": 60,
+      "x": 2560,
+      "y": -100,
+      "scale": 1.33333,
+      "transform": 0,
+      "bitdepth": 8,
+      "cm": "srgb",
+      "sdr_brightness": 1,
+      "sdr_saturation": 1,
+      "sdr_min_luminance": 0.2,
+      "sdr_max_luminance": 80,
+      "min_luminance": 0
+    },
+    {
+      "key": "samsung electric company|samsung|0x01000600",
+      "match_key": "samsung electric company|samsung|0x01000600",
+      "name": "HDMI-A-2",
+      "description": "Samsung Electric Company SAMSUNG 0x01000600",
+      "make": "Samsung Electric Company",
+      "model": "SAMSUNG",
+      "serial": "0x01000600",
+      "enabled": false,
+      "mode": "4096x2160@29.97Hz",
+      "width": 4096,
+      "height": 2160,
+      "refresh": 29.97,
+      "x": 2791,
+      "y": -3000,
+      "scale": 1,
+      "transform": 0,
+      "bitdepth": 8,
+      "cm": "srgb",
+      "sdr_brightness": 1,
+      "sdr_saturation": 1,
+      "sdr_min_luminance": 0.2,
+      "sdr_max_luminance": 80,
+      "min_luminance": 0
+    }
+  ],
+  "workspaces": {
+    "enabled": true,
+    "strategy": "sequential",
+    "max_workspaces": 6,
+    "group_size": 3,
+    "monitor_order": [
+      "acer technologies|xv272u v|3325073203lij",
+      "lg electronics|lg hdr 4k|101nthme9473",
+      "samsung electric company|samsung|0x01000600"
+    ],
+    "rules": [
+      {
+        "workspace": "1",
+        "output_key": "acer technologies|xv272u v|3325073203lij",
+        "output_name": "DP-2",
+        "default": true,
+        "persistent": true
+      },
+      {
+        "workspace": "2",
+        "output_key": "acer technologies|xv272u v|3325073203lij",
+        "output_name": "DP-2"
+      },
+      {
+        "workspace": "3",
+        "output_key": "acer technologies|xv272u v|3325073203lij",
+        "output_name": "DP-2"
+      },
+      {
+        "workspace": "4",
+        "output_key": "lg electronics|lg hdr 4k|101nthme9473",
+        "output_name": "HDMI-A-1",
+        "default": true,
+        "persistent": true
+      },
+      {
+        "workspace": "5",
+        "output_key": "lg electronics|lg hdr 4k|101nthme9473",
+        "output_name": "HDMI-A-1"
+      },
+      {
+        "workspace": "6",
+        "output_key": "lg electronics|lg hdr 4k|101nthme9473",
+        "output_name": "HDMI-A-1"
+      }
+    ]
+  },
+  "exec": ""
+}
